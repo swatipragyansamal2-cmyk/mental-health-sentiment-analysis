@@ -76,7 +76,8 @@ CNN outperformed other models due to better feature extraction and contextual un
 ## 🚧 Challenges
 - Handling sarcasm and informal language  
 - Ambiguity in emotional expressions  
-- Overlapping mental health categories  
+- Overlapping mental health categories
+- Multi-class classification complexity (distinguishing between multiple mental health conditions) 
 
 ---
 
